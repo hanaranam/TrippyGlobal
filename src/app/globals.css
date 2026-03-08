@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@keyframes slide-in-from-right {
+  from {
+    transform: translateX(100%);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-from-right {
+  animation: slide-in-from-right 0.35s ease-out forwards;
+}
+
+@keyframes slide-out-right {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0.6;
+  }
+}
+
+.animate-slide-out-right {
+  animation: slide-out-right 0.35s ease-out forwards;
+}
+
+@keyframes slide-in-from-left {
+  from {
+    transform: translateX(-100%);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-from-left {
+  animation: slide-in-from-left 0.35s ease-out forwards;
+}
+
+.social-login-btn {
+  background: #313131;
+  border: 1px solid #abb7c2;
+  color: white;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.social-login-btn:hover,
+.social-login-btn:active {
+  background: linear-gradient(to right, #5468ff, #81d8d0) !important;
+  border-color: transparent !important;
+  color: white !important;
+}
+.social-login-btn:hover svg path,
+.social-login-btn:active svg path {
+  fill: white;
+}
