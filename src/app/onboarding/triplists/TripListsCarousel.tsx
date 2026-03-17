@@ -91,7 +91,7 @@ export default function TripListsCarousel() {
   useEffect(() => {
     const t = setInterval(() => {
       setCenterIndex((i) => (i + 1) % 3);
-    }, 3000);
+    }, 2000);
     return () => clearInterval(t);
   }, []);
 

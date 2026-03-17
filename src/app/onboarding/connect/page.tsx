@@ -1,13 +1,12 @@
 import Link from "next/link";
 
-// Figma MCP assets (map + 5 avatars + add badge). Replace with local assets for production.
-const MAP_IMAGE = "https://www.figma.com/api/mcp/asset/45e74940-7b6f-4232-a4a0-add0678c95d6";
+const MAP_IMAGE = "/images/DottedMap.png";
 const AVATARS = [
-  "https://www.figma.com/api/mcp/asset/93f5a310-21cb-42b7-b403-19e4d76f2dd1",
-  "https://www.figma.com/api/mcp/asset/fe6a254a-4ac4-4348-8a25-d63eecd41320",
-  "https://www.figma.com/api/mcp/asset/10391091-47d2-43d3-abd4-8f36e4e5e9b0",
-  "https://www.figma.com/api/mcp/asset/376e6b28-1fd0-475e-b1c9-c4ac2d1e5ada",
-  "https://www.figma.com/api/mcp/asset/7053c0de-3288-4c38-b5df-ce31a206c033",
+  "/icons/Person1.svg",
+  "/icons/Person2.svg",
+  "/icons/Person3.svg",
+  "/icons/Person4.svg",
+  "/icons/Person5.svg",
 ];
 
 // Avatar positions over map (left in px, top relative to map top 0)
